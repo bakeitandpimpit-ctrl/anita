@@ -1,0 +1,7 @@
+{
+  "name": "CakeFlow Pro",
+  "description": "Integrated management system for artisanal confectionery with smart technical sheets, order tracking, and dynamic pricing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
